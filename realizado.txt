@@ -1,3 +1,5 @@
+He añadido un formato moderno de imagen que me faltaba. He usado ".webp" para el logo
+
 Favicon - SÍ
 Html5 para imagenes(figure) - SÍ
 Imagen según dispositivo (source) - SÍ

@@ -1,0 +1,161 @@
+WEBVTT
+
+
+00:00:00.060 --> 00:00:04.780
+Eu gero o index HTML e procedo a escrever o esqueleto HTML.
+
+00:00:04.820 --> 00:00:08.860
+Vou também importar alguns estilos que procederei a criar a seguir.
+
+00:00:08.880 --> 00:00:11.750
+Da mesma forma, gostaria de colocar uma tipografia especial.
+
+00:00:11.800 --> 00:00:15.140
+Vou usar a Roboto do Google. Vou apenas à página oficial deles,
+
+00:00:15.180 --> 00:00:18.800
+utilizarei apenas as que são finas e clico em "select this style".
+
+00:00:18.960 --> 00:00:22.500
+Em baixo, à direita, aparece o código que tenho que colocar no head da minha página.
+
+00:00:22.520 --> 00:00:26.380
+Agora no body, criarei uma div onde ficará a minha aplicação da calculadora.
+
+00:00:26.440 --> 00:00:30.800
+Vou dar-lhe um ID de app bg. Depois crio um form com o nome Calculator.
+
+00:00:30.840 --> 00:00:34.000
+É importante não omitir colocar-lhe um nome, já verão porquê.
+
+00:00:34.020 --> 00:00:38.240
+Dentro do form, os inputs seriam todos os elementos da calculadora,
+
+00:00:38.260 --> 00:00:42.220
+os botões dos números e o ecrã ou o campo onde se colocarão os resultados.
+
+00:00:42.280 --> 00:00:46.400
+Começamos criando um input do tipo text field de nome ans,
+
+00:00:46.440 --> 00:00:50.620
+de answer ou resposta em inglês, e desativamos o autocomplete e que seja só leitura.
+
+00:00:50.680 --> 00:00:54.589
+Procedo agora com os inputs do tipo botão para os números e operadores.
+
+00:00:54.640 --> 00:00:58.500
+Aqui, basicamente, agrupo-os em botões de quatro.
+
+00:00:58.520 --> 00:01:02.000
+Porque três deles serão os números consecutivos como aparecem nas calculadoras,
+
+00:01:02.020 --> 00:01:05.860
+e o quarto será o operador, à exceção da última fila.
+
+00:01:05.880 --> 00:01:10.100
+Teremos o zero com um botão clear e o botão do igual para avaliar as operações.
+
+00:01:10.160 --> 00:01:13.940
+Por cada grupo de botões simplesmente coloco uma quebra de linha.
+
+00:01:13.960 --> 00:01:16.400
+Assim se estaria a ver até agora, bastante simples.
+
+00:01:16.420 --> 00:01:20.400
+Agora o que temos que fazer é que, quando clicamos nos botões,
+
+00:01:20.440 --> 00:01:24.220
+estes números se vão colocando no ecrã ou no text field de cima.
+
+00:01:24.260 --> 00:01:28.900
+Como disse, para fazer isso bastará uma única linha de código de JavaScript puro.
+
+00:01:28.920 --> 00:01:31.820
+Mas primeiro deixem-me arrumar um pouco tudo com CSS.
+
+00:01:31.860 --> 00:01:35.010
+Começarei com o ID da div principal da minha aplicação.
+
+00:01:35.040 --> 00:01:38.190
+Colocar-lhe-ei uma altura de quatro e vinte pixeis e uma largura de trezentos pixeis.
+
+00:01:38.300 --> 00:01:43.060
+Vou colocar-lhe um fundo vermelho apenas para verificar como se vê.
+
+00:01:43.080 --> 00:01:46.980
+Sim, esse tamanho está bom. Apenas precisarei de uma borda com os cantos arredondados.
+
+00:01:47.020 --> 00:01:50.630
+Depois, o meu formulário será do tamanho completo da minha div principal
+
+00:01:50.700 --> 00:01:54.580
+e a cor de fundo será preta simplesmente. Assim está a ficar.
+
+00:01:54.600 --> 00:01:58.260
+Gosto. Depois, o input do text field quero que seja da largura completa do ecrã.
+
+00:01:58.270 --> 00:02:02.200
+Ou seja, da minha div principal. Assim mesmo, já está mais arrumado.
+
+00:02:02.260 --> 00:02:05.890
+No final, dedico-me a dar-lhe um design mais atraente.
+
+00:02:05.890 --> 00:02:09.199
+Porque agora isso não é o importante.
+
+00:02:12.980 --> 00:02:16.240
+Vamos agora sim ao que nos interessa. Dissemos que precisamos colocar
+
+00:02:16.300 --> 00:02:19.680
+o número do botão clicado no text field.
+
+00:02:19.720 --> 00:02:24.510
+Temos que fazer uso do evento onclick em cada input.
+
+00:02:24.580 --> 00:02:27.800
+Dentro simplesmente obtemos o elemento do text field usando document,
+
+00:02:27.860 --> 00:02:31.360
+ponto, o nome do nosso form, calculator, e depois o nome do input ans.
+
+00:02:31.480 --> 00:02:36.120
+E a este elemento concateno o valor que tem o botão clicado.
+
+00:02:36.140 --> 00:02:39.760
+Neste caso o sete. Isto funciona corretamente.
+
+00:02:39.780 --> 00:02:43.960
+O sete é adicionado ao text field cada vez que é clicado.
+
+00:02:43.970 --> 00:02:47.090
+Fazemos o mesmo para os restantes botões e operadores.
+
+00:02:47.220 --> 00:02:50.810
+Atenção que no da multiplicação o operador é um asterisco, não um X.
+
+00:02:50.820 --> 00:02:54.880
+E para o botão clear será um botão do tipo reset, que restaura todo o formulário.
+
+00:02:59.660 --> 00:03:03.300
+Limpando o text field, exatamente como queremos.
+
+00:03:03.360 --> 00:03:06.489
+Para o botão do igual, a instrução muda um pouco.
+
+00:03:06.560 --> 00:03:10.090
+Aqui é onde acontece a magia. Usamos também onclick,
+
+00:03:12.980 --> 00:03:16.660
+mas em vez de concatenar, usamos a função eval no valor do text field.
+
+00:03:16.680 --> 00:03:20.240
+E igualamos o resultado diretamente ao text field.
+
+00:03:20.320 --> 00:03:24.480
+E como vemos, já faz as operações corretamente: soma, subtração, multiplicação,
+
+00:03:24.500 --> 00:03:28.500
+divisão e até ponto decimal.
+
+00:03:28.540 --> 00:03:32.600
+E pronto. Assim de fácil tens uma calculadora feita com HTML, CSS e um pouco de JS.

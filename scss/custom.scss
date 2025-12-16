@@ -1,0 +1,153 @@
+// custom.scss - VERSIÓN SIMPLIFICADA SIN ERRORES
+
+// 1. VARIABLES BÁSICAS
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+$primary: #F28C38;
+$secondary: #24344B;
+$tertiary: #F2C94C;
+$light: #D9D9D9;
+$dark: #192738;
+$navbar-height: 180px; // cuando clico en barra navegación, el contenido se vea (no lo tapa navbar)
+$body-color: #D9D9D9;
+
+$font-family-sans-serif: 'Poppins', sans-serif;
+
+$body-bg: $dark;
+$body-color-base: $body-color;
+$border-radius: 2rem;
+
+$theme-colors: (
+    "primary": $primary,
+    "secondary": $secondary,
+    "dark": $dark,
+    "light": $light,
+);
+
+$grid-breakpoints: (
+    xs: 0,
+    sm: 576px,
+    md: 984px,
+    lg: 1000px,
+    xl: 1200px
+);
+
+// 2. IMPORTAR BOOTSTRAP
+// Importamos todo el framework para que use tus variables definidas arriba.
+@import "../node_modules/bootstrap/scss/bootstrap";
+// @use “../node_modules/bootstrap/scss/bootstrap";
+$fa-font-path: "../node_modules/@fortawesome/fontawesome-free/webfonts";
+
+
+// 3. SOLO EL GRADIENTE
+body {
+    background: radial-gradient(circle, $secondary 0%, $dark 80%, $dark 100%) fixed !important;
+}
+
+.top-header {
+    height: 25px;
+}
+
+:root {
+    scroll-padding-top: $navbar-height;
+}
+
+.btn-primary:hover {
+    background-color: darken($primary, 10%) !important;
+    box-shadow: $primary 0 0 15px !important;
+    transition: 0.5s;
+}
+
+.btn-secondary:hover {
+    background-color: darken($dark , 5%) !important;
+    color: $light;
+}
+
+.btn-secondary:active {
+    color: $primary !important;
+}
+
+.navbar-toggler:hover {
+    border: 1px solid $primary !important;
+    transition: 0.5s;
+}
+
+.foto-perfil:hover {
+    rotate: 2deg;
+    scale: 1.02;
+    transition: 0.5s;
+}
+
+@keyframes aparicion {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.aparicion {
+    opacity: 0;
+    animation: aparicion 1.5s ease-in-out forwards;
+}
+
+
+.navbar-espacio {
+    /* pt-5 no es suficiente */
+    padding-top: 150px !important;
+}
+
+.card:hover {
+    transition: 0.8s;
+    border: 1px solid $primary;
+    box-shadow: 0 0 15px rgba($primary, 0.6) !important;
+}
+
+@media (min-width: map-get($grid-breakpoints, sm)) {
+    .w-sm-50 {
+        width: 50% !important;
+    }
+    .w-sm-75{
+        width: 75% !important;
+    }
+}
+@media (min-width: map-get($grid-breakpoints, md)) {
+    .w-md-50 {
+        width: 50% !important;
+    }
+}
+
+
+
+.title-desa:hover {
+    transition: 0.6s;
+    color: darken($primary, 10%) !important;
+    letter-spacing: 2px;
+}
+
+.title-dani:hover,
+.navbar-brand:hover {
+    transform: scale(1.01);
+    transition: 0.4s;
+    color: lighten($light, 5%) !important;
+    filter: drop-shadow(0 0 8px $primary);
+}
+
+.carousel-item {
+    transition: transform 1s ease-in-out !important;
+}
+
+.scale:hover {
+    transform: scale(1.4);
+    transition: 0.4s;
+}
+
+
+.fas:hover {
+    color: $tertiary !important;
+}

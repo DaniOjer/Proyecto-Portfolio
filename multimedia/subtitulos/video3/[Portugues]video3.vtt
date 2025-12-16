@@ -1,0 +1,262 @@
+WEBVTT
+
+00:00:00.510 --> 00:00:02.530
+Visual Studio Code, um programa gratuito e de código aberto
+
+00:00:02.530 --> 00:00:04.330
+para editar código.
+
+00:00:04.410 --> 00:00:06.610
+O software é simplesmente uma coleção de arquivos
+
+00:00:06.610 --> 00:00:07.930
+de texto organizados de uma maneira precisa.
+
+00:00:08.370 --> 00:00:10.610
+O VS Code fornece um ambiente de desenvolvimento
+
+00:00:10.610 --> 00:00:13.390
+integrado para ajudá-lo a editar, analisar e gerenciar
+
+00:00:13.390 --> 00:00:14.430
+esses arquivos de forma eficaz.
+
+00:00:14.510 --> 00:00:16.630
+É um projeto da Microsoft que apareceu pela primeira vez
+
+00:00:16.630 --> 00:00:18.810
+em 2015 como um editor de código leve
+
+00:00:18.810 --> 00:00:21.290
+multiplataforma que lança uma nova atualização todo mês.
+
+00:00:21.930 --> 00:00:22.750
+Hoje, é o editor de código
+
+00:00:22.750 --> 00:00:23.750
+mais popular do mundo.
+
+00:00:24.310 --> 00:00:26.630
+Baixe-o e use-o para abrir uma pasta que
+
+00:00:26.630 --> 00:00:27.890
+contém seus arquivos de aplicação.
+
+00:00:28.490 --> 00:00:29.390
+Antes de poder escrever código de alta
+
+00:00:29.390 --> 00:00:31.689
+qualidade, você precisa deixar o editor com ótima aparência
+
+00:00:31.689 --> 00:00:34.090
+clicando no ícone de configurações para atualizar seus
+
+00:00:34.090 --> 00:00:35.950
+temas de sintaxe e ícones.
+
+00:00:35.970 --> 00:00:38.090
+Em seguida, você notará que o explorador de arquivos contém
+
+00:00:38.090 --> 00:00:39.610
+todos os arquivos neste diretório.
+
+00:00:39.850 --> 00:00:41.390
+Abra um arquivo e você notará como o texto
+
+00:00:41.390 --> 00:00:42.350
+interno está colorido.
+
+00:00:42.450 --> 00:00:44.310
+Isso ocorre porque o VS Code analisa os
+
+00:00:44.310 --> 00:00:46.170
+símbolos dentro do arquivo para realizar o destaque de sintaxe.
+
+00:00:47.630 --> 00:00:49.550
+Ele detectará automaticamente problemas no seu código.
+
+00:00:49.690 --> 00:00:51.750
+Se uma variável não for usada, ela se torna
+
+00:00:51.750 --> 00:00:52.730
+um pouco mais opaca.
+
+00:00:52.850 --> 00:00:55.150
+Uma linha amarela aparecerá se o seu código não
+
+00:00:55.150 --> 00:00:55.750
+compilar.
+
+00:00:55.750 --> 00:00:57.390
+Abra o arquivo para mais detalhes.
+
+00:00:57.710 --> 00:00:59.850
+Ele também cria um contorno da estrutura do
+
+00:00:59.850 --> 00:01:01.590
+código para navegar rapidamente para a linha de
+
+00:01:01.590 --> 00:01:02.210
+código que você está procurando.
+
+00:01:02.770 --> 00:01:04.030
+Agora, ao começar a escrever algum
+
+00:01:04.030 --> 00:01:05.970
+código neste arquivo, você notará uma pequena caixa
+
+00:01:05.970 --> 00:01:07.010
+que aparece enquanto você digita.
+
+00:01:07.190 --> 00:01:09.530
+Desenvolvedores profissionais raramente escrevem cada caractere.
+
+00:01:09.870 --> 00:01:11.650
+Em vez disso, eles usam o IntelliSense
+
+00:01:11.650 --> 00:01:14.550
+do VS Code para autocompletar o código que pretendiam escrever.
+
+00:01:14.790 --> 00:01:16.450
+Quando a sugestão correta aparecer, clique em
+
+00:01:16.450 --> 00:01:17.830
+Tab ou Enter para completá-la.
+
+00:01:18.030 --> 00:01:19.490
+Você também pode clicar com o botão direito no seu código
+
+00:01:19.490 --> 00:01:21.810
+para encontrar uma variedade de opções para analisá-lo
+
+00:01:21.810 --> 00:01:22.750
+e refatorá-lo.
+
+00:01:22.750 --> 00:01:24.230
+Mas quase tudo o que você pode fazer
+
+00:01:24.230 --> 00:01:25.790
+manualmente, você pode fazer mais rápido com o
+
+00:01:25.790 --> 00:01:26.150
+teclado.
+
+00:01:26.290 --> 00:01:28.030
+Pressione Control-Shift-P para abrir
+
+00:01:28.030 --> 00:01:28.890
+a paleta de comandos.
+
+00:01:28.970 --> 00:01:30.750
+A partir daqui, você pode acessar rapidamente qualquer comando
+
+00:01:30.750 --> 00:01:32.590
+do VS Code ou qualquer arquivo no seu
+
+00:01:32.590 --> 00:01:32.930
+projeto.
+
+00:01:33.170 --> 00:01:35.090
+Vamos usá-lo para abrir uma sessão de terminal,
+
+00:01:35.330 --> 00:01:36.850
+que traz a linha de comando bem aqui na
+
+00:01:36.850 --> 00:01:37.170
+parte inferior.
+
+00:01:37.490 --> 00:01:39.190
+Podemos usá-lo para executar comandos neste projeto,
+
+00:01:39.510 --> 00:01:41.490
+como Git init, para ligar o controle
+
+00:01:41.490 --> 00:01:41.590
+de origem.
+
+00:01:41.790 --> 00:01:43.410
+Ou melhor ainda, podemos clicar no ícone de controle
+
+00:01:43.410 --> 00:01:44.830
+de origem para executar comandos Git com uma interface
+
+00:01:44.830 --> 00:01:45.990
+visual.
+
+00:01:46.610 --> 00:01:49.090
+O VS Code é minimalista por design, mas como
+
+00:01:49.090 --> 00:01:50.970
+um projeto JavaScript de código aberto, é
+
+00:01:50.970 --> 00:01:51.710
+fácil de estender.
+
+00:01:51.710 --> 00:01:53.910
+No painel de extensão, você encontrará um enorme
+
+00:01:53.910 --> 00:01:56.450
+número de pacotes que oferecem ferramentas especializadas para
+
+00:01:56.450 --> 00:01:58.470
+qualquer framework ou linguagem com que esteja trabalhando.
+
+00:01:58.550 --> 00:01:59.830
+A maioria dos projetos de software trabalha
+
+00:01:59.830 --> 00:02:01.110
+com a nuvem em alguma capacidade.
+
+00:02:01.450 --> 00:02:03.390
+O botão remoto pode conectar seu editor a
+
+00:02:03.390 --> 00:02:05.830
+um repositório remoto do GitHub, um contêiner
+
+00:02:05.830 --> 00:02:06.430
+Docker ou um servidor em nuvem.
+
+00:02:07.009 --> 00:02:08.789
+E você pode até executar o VS Code na
+
+00:02:08.789 --> 00:02:10.510
+nuvem para acessá-lo a partir do navegador
+
+00:02:10.510 --> 00:02:11.370
+em qualquer máquina.
+
+00:02:11.690 --> 00:02:13.690
+Este foi o VS Code em 100 segundos.
+
+00:02:14.010 --> 00:02:14.610
+Clique no botão Curtir
+
+00:02:14.610 --> 00:02:16.350
+e assine se quiser ver mais vídeos curtos
+
+00:02:16.350 --> 00:02:16.770
+como este.
+
+00:02:17.090 --> 00:02:19.390
+E se você realmente quiser maximizar sua produtividade como
+
+00:02:19.390 --> 00:02:21.570
+desenvolvedor, lancei um novo curso de
+
+00:02:21.570 --> 00:02:23.990
+"VS Code Magic Tricks" que contém uma tonelada de
+
+00:02:23.990 --> 00:02:26.070
+truques de produtividade para iniciantes e
+
+00:02:26.070 --> 00:02:26.710
+desenvolvedores avançados.
+
+00:02:27.050 --> 00:02:28.710
+Os primeiros 10 vídeos são gratuitos, então
+
+00:02:28.710 --> 00:02:31.370
+confira-os em Fireship.io. Obrigado por assistir e
+
+00:02:31.370 --> 00:02:32.610
+vejo você no próximo.

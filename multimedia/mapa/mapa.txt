@@ -1,0 +1,18 @@
+<img src="[solar-system] (importada)" width="1280" height="427" border="0" usemap="#map" />
+
+<map name="map">
+<!-- #$-:Image map file created by GIMP Image Map plug-in -->
+<!-- #$-:GIMP Image Map plug-in by Maurits Rijk -->
+<!-- #$-:Please do not edit lines starting with "#$" -->
+<!-- #$VERSION:2.3 -->
+<!-- #$AUTHOR:dojeraldav -->
+<area shape="rect" coords="3,1,104,392" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Q5EpWGoA5XyR7SYlvqHbMshPXxQs12mtpcfV_fkF1nbvpyhyCcTZ-EF-HXeqECglBooMGatJx-ZcnZPie9FWKB2nODlgMTnl9VdpxgK6CQ&amp;s=10" />
+<area shape="rect" coords="126,189,166,241" href="https://astronomiaparatodos.com/wp-content/uploads/2024/10/mercurio_b.jpg" />
+<area shape="rect" coords="180,178,249,239" href="https://upload.wikimedia.org/wikipedia/commons/b/b2/Venus_2_Approach_Image.jpg" />
+<area shape="rect" coords="322,154,357,184" href="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Full_Moon_Luc_Viatour.jpg/330px-Full_Moon_Luc_Viatour.jpg" />
+<area shape="rect" coords="366,174,439,251" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR0JSNleC61huDUyn13HXsBGNtSKV4NU3y_SmMNS-JT0vUW1beBVcKqfzPczEFKIGIUP1GbNvvk9-2C3tkPS1zxAMjSPU-vWzvZmSuh7PymA&amp;s=10" />
+<area shape="rect" coords="455,54,683,364" href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/330px-Jupiter_OPAL_2024.png" />
+<area shape="rect" coords="705,84,900,348" href="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" />
+<area shape="rect" coords="910,124,1063,295" href="https://upload.wikimedia.org/wikipedia/commons/6/69/Uranus_Voyager2_color_calibrated.png" />
+<area shape="rect" coords="1083,127,1210,309" href="https://spaceplace.nasa.gov/all-about-neptune/sp/neptune1.sp.jpg" />
+</map>

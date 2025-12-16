@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:00.060 --> 00:00:04.780
+Je génère le fichier index HTML et je commence à écrire la structure de base en HTML.
+
+00:00:04.820 --> 00:00:08.860
+J’importerai également quelques styles que je vais créer ensuite.
+
+00:00:08.880 --> 00:00:11.750
+De même, j’aimerais lui ajouter une typographie spéciale.
+
+00:00:11.800 --> 00:00:15.140
+J’utiliserai la police Roboto de Google. Je vais simplement sur leur site officiel,
+
+00:00:15.180 --> 00:00:18.800
+je sélectionne uniquement les versions fines et je clique sur « select this
+
+00:00:18.960 --> 00:00:22.500
+style ». En bas à droite apparaît le code que je dois placer dans le head
+
+00:00:22.520 --> 00:00:26.380
+de ma page. Maintenant, dans le body, je vais créer une div où ira mon
+
+00:00:26.440 --> 00:00:30.800
+application de calculatrice. Je lui donnerai l’ID app bg. Ensuite, je crée un formulaire
+
+00:00:30.840 --> 00:00:34.000
+nommé Calculator. Il est important de ne pas oublier de lui donner un nom,
+
+00:00:34.020 --> 00:00:38.240
+vous verrez pourquoi. À l’intérieur du formulaire, les inputs seront tous les éléments
+
+00:00:38.260 --> 00:01:42.220
+de la calculatrice : les boutons numériques et l’écran ou champ où seront
+
+00:01:42.280 --> 00:01:46.400
+affichés les résultats. Nous commençons par créer un champ de texte
+
+00:01:46.440 --> 00:01:50.620
+nommé ans (pour « answer »), et nous désactivons l’autocomplétion
+
+00:01:50.680 --> 00:01:54.589
+et le rendons en lecture seule. Je poursuis maintenant avec les inputs de type
+
+00:01:54.640 --> 00:01:58.500
+bouton pour les chiffres et les opérateurs. Je les regroupe essentiellement par quatre,
+
+00:01:58.520 --> 00:02:02.000
+car trois sont des chiffres consécutifs, comme sur les calculatrices,
+
+00:02:02.020 --> 00:02:05.860
+et le quatrième est l’opérateur, sauf pour la dernière rangée
+
+00:02:05.880 --> 00:02:10.100
+où nous n’avons que le zéro, un bouton clear et le bouton égal permettant
+
+00:02:10.160 --> 00:02:13.940
+d’évaluer les opérations. Pour chaque groupe, j’ajoute simplement un saut de ligne.
+
+00:02:13.960 --> 00:02:16.400
+Voici à quoi cela ressemble pour l’instant, assez simple.
+
+00:02:16.420 --> 00:02:20.400
+Maintenant, nous devons faire en sorte que lorsque nous cliquons sur les boutons,
+
+00:02:20.440 --> 00:02:24.220
+les chiffres s’affichent dans le petit écran ou champ de texte du haut.
+
+00:02:24.260 --> 00:02:28.900
+Comme je l’ai dit, pour cela il suffit d’une seule ligne de JavaScript pur.
+
+00:02:28.920 --> 00:02:31.820
+Mais d’abord, laissez-moi tout arranger un peu avec du CSS.
+
+00:02:31.860 --> 00:02:35.010
+Je commence avec l’ID de la div principale de mon application.
+
+00:02:35.040 --> 00:02:38.190
+Je lui mets une hauteur de… hmm, quatre-vingt—quatre-vingt,
+
+00:02:38.300 --> 00:02:43.060
+heure parfaite—pixels et une largeur de trois cents
+
+00:02:43.080 --> 00:02:46.980
+pixels. Je lui mets un fond rouge juste pour vérifier l’apparence.
+
+00:02:47.020 --> 00:02:50.630
+Oui, la taille est correcte. Je dois juste ajouter une bordure avec des coins légèrement
+
+00:02:50.700 --> 00:02:54.580
+arrondis. Ensuite, mon formulaire occupera toute la taille de la div
+
+00:02:54.600 --> 00:02:58.260
+principale et le fond sera simplement noir. Ça commence à bien prendre forme.
+
+00:02:58.270 --> 00:02:02.200
+J’aime bien. Ensuite, je veux que le champ de texte prenne toute la largeur
+
+00:02:02.260 --> 00:02:05.890
+de l’écran, c’est-à-dire celle de ma div principale. Voilà, c’est déjà mieux aligné.
+
+00:02:05.890 --> 00:02:09.199
+À la fin, je me consacrerai à rendre le design plus attrayant, car pour le moment
+
+00:02:09.258 --> 00:02:12.940
+ce n’est pas le plus important. Passons maintenant à ce qui nous intéresse.
+
+00:02:12.980 --> 00:02:16.240
+Nous devons faire apparaître le chiffre du bouton cliqué dans le champ de texte.
+
+00:02:16.300 --> 00:02:19.680
+Et comme je l’ai dit, avec une seule ligne de JavaScript. Pour cela,
+
+00:02:19.720 --> 00:02:24.510
+nous devons utiliser l’événement onclick dans chaque input, et à l’intérieur,
+
+00:02:24.580 --> 00:02:27.800
+nous récupérons simplement l’élément du champ de texte
+
+00:02:27.860 --> 00:02:31.360
+en utilisant document, point, le nom de notre formulaire,
+
+00:02:31.480 --> 00:02:36.120
+calculator, puis point, le nom de notre champ de texte,
+
+00:02:36.140 --> 00:02:39.760
+ans, et point value. Et à cet élément, nous concaténons la valeur du bouton
+
+00:02:39.780 --> 00:02:43.960
+cliqué, dans ce cas le sept. Nous vérifions et, comme on le voit, le sept s’ajoute
+
+00:02:43.970 --> 00:02:47.090
+bien à chaque clic. Nous faisons exactement la même chose pour les autres boutons,
+
+00:02:47.220 --> 00:02:50.810
+en changeant bien sûr la valeur concaténée, y compris avec les opérateurs plus,
+
+00:02:50.820 --> 00:02:54.880
+moins, multiplication et division. Attention : pour la multiplication, l’opérateur
+
+00:02:54.920 --> 00:02:59.400
+est un astérisque, pas un X. Et pour le bouton clear, ce sera plutôt un
+
+00:02:59.660 --> 00:03:03.300
+bouton de type reset. Cela réinitialisera tout le formulaire,
+
+00:03:03.360 --> 00:03:06.489
+c’est-à-dire qu’il videra notre champ de texte, ce que nous voulons exactement,
+
+00:03:06.560 --> 00:03:10.090
+et cela nous évite d’utiliser un onclick dans ce cas.
+
+00:03:10.100 --> 00:03:12.940
+Pour le bouton égal, je le ferai dans un instant, car l’instruction change un peu :
+
+00:03:12.980 --> 00:03:16.660
+c’est là que toute la magie opère. D’abord, je vérifie que tous les boutons
+
+00:03:16.680 --> 00:03:20.240
+fonctionnent correctement. Comme on le voit, le bouton clear fonctionne aussi bien.
+
+00:03:20.320 --> 00:03:24.480
+Et maintenant, pour le bouton égal, j’utiliserai aussi onclick,
+
+00:03:24.500 --> 00:03:28.500
+mais au lieu de concaténer un caractère, nous allons utiliser la fonction
+
+00:03:28.540 --> 00:03:32.600
+eval de JavaScript et lui passer en paramètre la valeur présente dans le
+
+00:03:32.680 --> 00:03:36.760
+champ de texte. Ainsi. Ici, on ne concatène plus, on assigne directement
+
+00:03:36.820 --> 00:03:39.100
+le résultat au champ de texte.
+
+00:03:39.120 --> 00:03:43.080
+Nous testons, et comme on le voit, cela effectue correctement les opérations :
+
+00:03:43.160 --> 00:03:47.100
+addition, soustraction, multiplication et division, même avec des décimales.
+
+00:03:47.120 --> 00:03:51.300
+Et voilà. Aussi simple que cela, vous avez maintenant une calculatrice réalisée en
+
+00:03:51.440 --> 00:03:54.069
+HTML, CSS et grâce à une seule instruction de JavaScript pur.

@@ -1,0 +1,178 @@
+WEBVTT
+
+00:00:00.060 --> 00:00:04.780
+Ich erstelle die HTML-Indexdatei und beginne damit, das HTML-Grundgerüst zu schreiben.
+
+00:00:04.820 --> 00:00:08.860
+Ich werde auch einige Styles importieren, die ich anschließend erstellen werde.
+
+00:00:08.880 --> 00:00:11.750
+Außerdem möchte ich eine spezielle Schriftart hinzufügen.
+
+00:00:11.800 --> 00:00:15.140
+Ich werde die Roboto-Schriften von Google verwenden. Ich gehe einfach auf die offizielle Seite,
+
+00:00:15.180 --> 00:00:18.800
+wähle nur die dünnen Varianten und klicke auf „select this
+
+00:00:18.960 --> 00:00:22.500
+style“. Unten rechts erscheint der Code, den ich in den head-Bereich meiner Seite
+
+00:00:22.520 --> 00:00:26.380
+einfügen muss. Nun erstelle ich im body ein div, in dem meine
+
+00:00:26.440 --> 00:00:30.800
+Taschenrechner-Anwendung untergebracht wird. Ich gebe ihm die ID app bg. Dann erstelle ich ein Formular
+
+00:00:30.840 --> 00:00:34.000
+mit dem Namen Calculator. Es ist wichtig, einen Namen zu vergeben,
+
+00:00:34.020 --> 00:00:38.240
+ihr werdet gleich sehen warum. Innerhalb des Formulars befinden sich alle Inputs,
+
+00:00:38.260 --> 00:00:42.220
+also die Elemente des Taschenrechners: die Zahlenbuttons und das Feld, in dem
+
+00:00:42.280 --> 00:00:46.400
+die Ergebnisse angezeigt werden. Wir beginnen mit einem Texteingabefeld
+
+00:01:46.440 --> 00:01:50.620
+mit dem Namen ans (für „answer“), deaktivieren das Autocomplete
+
+00:01:50.680 --> 00:01:54.589
+und setzen es auf Nur-Lesen. Dann fahre ich mit den Buttons für Zahlen und
+
+00:01:54.640 --> 00:01:58.500
+Operatoren fort. Grundsätzlich gruppiere ich sie in Vierergruppen,
+
+00:01:58.520 --> 00:02:02.000
+da drei davon fortlaufende Zahlen sind – wie auf einem Taschenrechner –
+
+00:02:02.020 --> 00:02:05.860
+und der vierte ein Operator ist. Mit Ausnahme der letzten Reihe,
+
+00:02:05.880 --> 00:02:10.100
+wo wir nur die Null, einen Clear-Button und den Gleichheits-Button haben, welcher
+
+00:02:10.160 --> 00:02:13.940
+die Operationen auswertet. Nach jeder Gruppe füge ich einen Zeilenumbruch ein.
+
+00:02:13.960 --> 00:02:16.400
+So sieht es bisher aus – ziemlich einfach.
+
+00:02:16.420 --> 00:02:20.400
+Jetzt müssen wir erreichen, dass beim Klicken eines Buttons die Zahl im oberen
+
+00:02:20.440 --> 00:02:24.220
+Textfeld erscheint.
+
+00:02:24.260 --> 00:02:28.900
+Wie gesagt, dafür brauchen wir nur eine einzige Zeile reines JavaScript.
+
+00:02:28.920 --> 00:02:31.820
+Aber zuerst bringe ich alles etwas mit CSS in Form.
+
+00:02:31.860 --> 00:02:35.010
+Ich beginne mit der ID des Haupt-divs meiner Anwendung.
+
+00:02:35.040 --> 00:02:38.190
+Ich gebe ihm eine Höhe von… hmm, vierzwanzig—vierzwanzig,
+
+00:02:38.300 --> 00:02:43.060
+perfekte Zeit—Pixel und eine Breite von dreihundert
+
+00:02:43.080 --> 00:02:46.980
+Pixel. Ich setze einen roten Hintergrund, nur um zu prüfen, wie es aussieht.
+
+00:02:47.020 --> 00:02:50.630
+Ja, die Größe passt. Ich brauche nur einen Rahmen mit etwas abgerundeten Ecken.
+
+00:02:50.700 --> 00:02:54.580
+Dann soll mein Formular die gesamte Größe des Haupt-divs einnehmen,
+
+00:02:54.600 --> 00:02:58.260
+und der Hintergrund soll schwarz sein. Es nimmt langsam Form an.
+
+00:02:58.270 --> 00:02:02.200
+Gefällt mir. Das Textfeld soll nun die gesamte Breite
+
+00:02:02.260 --> 00:02:05.890
+des Haupt-divs einnehmen. Genau so. Es wirkt jetzt etwas ordentlicher.
+
+00:02:05.890 --> 00:02:09.199
+Am Ende kümmere ich mich um ein schöneres Design, denn das ist im Moment nicht
+
+00:02:09.258 --> 00:02:12.940
+wichtig. Nun kommt der entscheidende Teil. Wir müssen erreichen, dass
+
+00:02:12.980 --> 00:02:16.240
+die geklickte Zahl in das Textfeld geschrieben wird. Mit einer einzigen Zeile.
+
+00:02:16.300 --> 00:02:19.680
+Dazu verwenden wir das onclick-Event in jedem Input und greifen darin auf das
+
+00:02:19.720 --> 00:02:24.510
+Textfeld zu, indem wir document, Punkt, den Namen unseres Formulars
+
+00:02:24.580 --> 00:02:27.800
+Calculator, dann Punkt, den Namen unseres Textfelds
+
+00:02:27.860 --> 00:02:31.360
+ans, und Punkt value verwenden. An dieses Value hängen wir den Wert des
+
+00:02:31.480 --> 00:02:36.120
+geklickten Buttons – in diesem Fall die Sieben. Wir prüfen es, und wie wir sehen,
+
+00:02:36.140 --> 00:02:39.760
+wird die Sieben jedes Mal hinzugefügt. Dasselbe machen wir mit den anderen Buttons,
+
+00:02:39.780 --> 00:02:43.960
+auch mit den Operatoren plus, minus, Multiplikation und Division. Achtung:
+
+00:02:43.970 --> 00:02:47.090
+Für die Multiplikation wird ein Stern, kein X verwendet.
+
+00:02:47.220 --> 00:02:50.810
+Für den Clear-Button nehmen wir einen Button vom Typ reset.
+
+00:02:50.820 --> 00:02:54.880
+Dieser setzt das gesamte Formular zurück, also auch das Textfeld,
+
+00:02:54.920 --> 00:02:59.400
+was genau das ist, was wir wollen. So sparen wir uns ein onclick-Event.
+
+00:02:59.660 --> 00:03:03.300
+Für den Gleichheits-Button mache ich es etwas später, da sich die Anweisung
+
+00:03:03.360 --> 00:03:06.489
+leicht ändert – dort passiert praktisch die Magie.
+
+00:03:06.560 --> 00:03:10.090
+Zuerst prüfe ich, ob alle Buttons korrekt funktionieren.
+
+00:03:10.100 --> 00:03:12.940
+Wie wir sehen, funktioniert auch der Clear-Button einwandfrei.
+
+00:03:12.980 --> 00:03:16.660
+Nun verwende ich ebenfalls onclick, aber anstatt einen Wert anzuhängen,
+
+00:03:16.680 --> 00:03:20.240
+nutzen wir die JavaScript-Funktion eval und übergeben ihr den aktuellen Wert des
+
+00:03:20.320 --> 00:03:24.480
+Textfelds. So. Hier wird kein Wert mehr angehängt, sondern direkt das Ergebnis
+
+00:03:24.500 --> 00:03:28.500
+in das Textfeld geschrieben.
+
+00:03:28.540 --> 00:03:32.600
+Wir testen es, und wie wir sehen, führt der Taschenrechner nun korrekt
+
+00:03:32.680 --> 00:03:36.760
+Additionen, Subtraktionen, Multiplikationen und Divisionen aus – sogar mit Dezimalzahlen.
+
+00:03:36.820 --> 00:03:39.100
+Und fertig. So einfach baut man einen
+
+00:03:39.120 --> 00:03:43.080
+Taschenrechner mit HTML, CSS und einer einzigen Zeile reinem JavaScript.

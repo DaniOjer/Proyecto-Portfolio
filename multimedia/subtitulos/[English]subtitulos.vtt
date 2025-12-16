@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:00.060 --> 00:00:04.780
+I generate the HTML index and proceed to write the HTML skeleton.
+
+00:00:04.820 --> 00:00:08.860
+I will also import some styles that I will create next.
+
+00:00:08.880 --> 00:00:11.750
+I’d also like to add a special font.
+
+00:00:11.800 --> 00:00:15.140
+I’ll use Google’s Roboto fonts. I just go to their official page,
+
+00:00:15.180 --> 00:00:18.800
+use only the thin ones and click on "select this
+
+00:00:18.960 --> 00:00:22.500
+style." At the bottom right, the code that I need to place in the head of
+
+00:00:22.520 --> 00:00:26.380
+my page appears. Now in the body, I’ll create a div where my calculator
+
+00:00:26.440 --> 00:00:30.800
+application will go. I’ll name it app bg. Then I create a form with the name
+
+00:00:30.840 --> 00:00:34.000
+Calculator. It is important not to skip giving it a name,
+
+00:00:34.020 --> 00:00:38.240
+you’ll see why. Inside the form, the inputs will be all the calculator
+
+00:00:38.260 --> 00:00:42.220
+elements, the number buttons and the screen or field where the
+
+00:00:42.280 --> 00:00:46.400
+results will be placed. We begin by creating a text input field named
+
+00:00:46.440 --> 00:00:50.620
+ans, short for “answer,” and we disable autocomplete
+
+00:00:50.680 --> 00:00:54.589
+and set it to read-only. Now I proceed with the input buttons for the
+
+00:00:54.640 --> 00:00:58.500
+numbers and operators. Basically, I group them in sets of four,
+
+00:00:58.520 --> 00:01:02.000
+because three will be consecutive numbers as they appear on
+
+00:01:02.020 --> 00:01:05.860
+calculators, and the fourth will be an operator, except for the last row,
+
+00:01:05.880 --> 00:01:10.100
+where we only have zero with a clear button and the equal button to evaluate
+
+00:01:10.160 --> 00:01:13.940
+the operations. For each group I simply add a line break.
+
+00:01:13.960 --> 00:01:16.400
+This is what it looks like so far, pretty simple.
+
+00:01:16.420 --> 00:01:20.400
+Now what we need is that when we click the buttons, the numbers
+
+00:01:20.440 --> 00:01:24.220
+appear in the little screen or text field above.
+
+00:01:24.260 --> 00:01:28.900
+As I said, to do that we only need one single line of pure JavaScript.
+
+00:01:28.920 --> 00:01:31.820
+But first let me arrange everything a bit using CSS.
+
+00:01:31.860 --> 00:01:35.010
+I’ll start with the ID of the main div of my application.
+
+00:01:35.040 --> 00:01:38.190
+I’ll set a height of… hmm, four twenty—four twenty,
+
+00:01:38.300 --> 00:01:43.060
+perfect time—pixels, and a width of three hundred
+
+00:01:43.080 --> 00:01:46.980
+pixels. I’ll add a red background just to check how it looks.
+
+00:01:47.020 --> 00:01:50.630
+Yes, that size is fine. I’ll just need a border with slightly rounded
+
+00:01:50.700 --> 00:01:54.580
+corners. Then the form will take the full size of the main div,
+
+00:01:54.600 --> 00:01:58.260
+and the background color will simply be black. It's coming along.
+
+00:01:58.270 --> 00:02:02.200
+I like it. Next, I want the text field input to be the full width of the
+
+00:02:02.260 --> 00:02:05.890
+screen, meaning my main div. Just like that, now it looks more organized.
+
+00:02:05.890 --> 00:02:09.199
+Later I’ll make it look more attractive, because right now that’s not
+
+00:02:09.258 --> 00:02:12.940
+important. Now let’s move on to what matters. We said we need to place
+
+00:02:12.980 --> 00:02:16.240
+the number of the clicked button into the text field. So to do that,
+
+00:02:16.300 --> 00:02:19.680
+and with just one line as mentioned, we must use the
+
+00:02:19.720 --> 00:02:24.510
+onclick event in each input, and inside we simply get the text field
+
+00:02:24.580 --> 00:02:27.800
+element using document, dot, the name of our form,
+
+00:02:27.860 --> 00:02:31.360
+which is calculator, then dot, the name of our text field input,
+
+00:02:31.480 --> 00:02:36.120
+ans, and dot value. And to this element we concatenate the value of the
+
+00:02:36.140 --> 00:02:39.760
+clicked button—in this case, seven. We can verify that this instruction is
+
+00:02:39.780 --> 00:02:43.960
+working correctly, and as we can see, seven is added to the text field each time
+
+00:02:43.970 --> 00:02:47.090
+it is clicked. We do the same for the other buttons,
+
+00:02:47.220 --> 00:02:50.810
+changing the concatenated value, including the operators plus,
+
+00:02:50.820 --> 00:02:54.880
+minus, multiplication, and division. Note that for multiplication, the operator is an
+
+00:02:54.920 --> 00:02:59.400
+asterisk, not an X. And for the clear button, it will rather be a reset
+
+00:02:59.660 --> 00:03:03.300
+type. This will restore the entire form,
+
+00:03:03.360 --> 00:03:06.489
+meaning it clears our text field, which is exactly what we want,
+
+00:03:06.560 --> 00:03:10.090
+and that way we avoid adding an onclick event in this case.
+
+00:03:10.100 --> 00:03:12.940
+For the equal button, I’ll do it in a moment because the instruction changes a
+
+00:03:12.980 --> 00:03:16.660
+bit; that's where the magic happens. First I’ll check that all
+
+00:03:16.680 --> 00:03:20.240
+the buttons work correctly. As we can see, the clear also works
+
+00:03:20.320 --> 00:03:24.480
+properly. And now, for the equal button, I’ll also use onclick,
+
+00:03:24.500 --> 00:03:28.500
+but instead of concatenating the character, what we will do is use the
+
+00:03:28.540 --> 00:03:32.600
+JavaScript eval function, passing as a parameter the same value that the
+
+00:03:32.680 --> 00:03:36.760
+text field already contains. Like this. Just note: now we aren’t concatenating;
+
+00:03:36.820 --> 00:03:39.100
+we directly set the result to the text field.
+
+00:03:39.120 --> 00:03:43.080
+We proceed to test, and as we can see, it already performs operations correctly:
+
+00:03:43.160 --> 00:03:47.100
+addition, subtraction, multiplication, and division, even with decimals.
+
+00:03:47.120 --> 00:03:51.300
+And that’s it. Just like that, you already have a calculator made with HTML,
+
+00:03:51.440 --> 00:03:54.069
+CSS, and a single line of pure JavaScript.

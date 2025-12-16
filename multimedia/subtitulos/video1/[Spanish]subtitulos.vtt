@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:00.060 --> 00:00:04.780
+Genero el archivo index.html y empiezo a escribir la estructura base en HTML.
+
+00:00:04.820 --> 00:00:08.860
+También importaré algunos estilos que crearé después.
+
+00:00:08.880 --> 00:00:11.750
+Igualmente, me gustaría añadirle una tipografía especial.
+
+00:00:11.800 --> 00:00:15.140
+Usaré la fuente Roboto de Google. Simplemente voy a su sitio oficial,
+
+00:00:15.180 --> 00:00:18.800
+selecciono únicamente las versiones finas y hago clic en “select this style”.
+
+00:00:18.960 --> 00:00:22.500
+En la parte inferior derecha aparece el código que debo colocar dentro del head
+
+00:00:22.520 --> 00:00:26.380
+de mi página. Ahora, en el body, crearé un div donde irá mi
+
+00:00:26.440 --> 00:00:30.800
+aplicación de calculadora. Le daré el ID app bg. Luego creo un formulario
+
+00:00:30.840 --> 00:00:34.000
+llamado Calculator. Es importante no olvidar darle un nombre,
+
+00:00:34.020 --> 00:00:38.240
+ya verán por qué. Dentro del formulario, los inputs serán todos los elementos
+
+00:00:38.260 --> 00:01:42.220
+de la calculadora: los botones numéricos y la pantalla o campo donde se
+
+00:01:42.280 --> 00:01:46.400
+mostrarán los resultados. Comenzamos creando un campo de texto
+
+00:01:46.440 --> 00:01:50.620
+llamado ans (de “answer”), desactivamos el autocompletado
+
+00:01:50.680 --> 00:01:54.589
+y lo dejamos como solo lectura. Continúo ahora con los inputs de tipo
+
+00:01:54.640 --> 00:01:58.500
+botón para los números y los operadores. Los agrupo básicamente de cuatro en cuatro,
+
+00:01:58.520 --> 00:02:02.000
+porque tres son números consecutivos, como en una calculadora,
+
+00:02:02.020 --> 00:02:05.860
+y el cuarto es el operador, excepto en la última fila,
+
+00:02:05.880 --> 00:02:10.100
+donde tenemos solo el cero, un botón clear y el botón igual que permite
+
+00:02:10.160 --> 00:02:13.940
+evaluar las operaciones. Para cada grupo simplemente agrego un salto de línea.
+
+00:02:13.960 --> 00:02:16.400
+Así es como se ve por ahora, bastante simple.
+
+00:02:16.420 --> 00:02:20.400
+Ahora necesitamos lograr que cuando hagamos clic en los botones,
+
+00:02:20.440 --> 00:02:24.220
+los números aparezcan en la pequeña pantalla o campo de texto superior.
+
+00:02:24.260 --> 00:02:28.900
+Como dije, para esto basta con una sola línea de JavaScript puro.
+
+00:02:28.920 --> 00:02:31.820
+Pero primero, déjenme acomodar todo un poco con CSS.
+
+00:02:31.860 --> 00:02:35.010
+Comienzo con el ID del div principal de mi aplicación.
+
+00:02:35.040 --> 00:02:38.190
+Le pongo una altura de… hmm, ochenta—ochenta,
+
+00:02:38.300 --> 00:02:43.060
+perfecto—píxeles y un ancho de trescientos
+
+00:02:43.080 --> 00:02:46.980
+píxeles. Le pongo un fondo rojo solo para comprobar la apariencia.
+
+00:02:47.020 --> 00:02:50.630
+Sí, el tamaño es correcto. Solo tengo que añadir un borde con esquinas
+
+00:02:50.700 --> 00:02:54.580
+ligeramente redondeadas. Luego, mi formulario ocupará todo el tamaño del div
+
+00:02:54.600 --> 00:02:58.260
+principal y el fondo será simplemente negro. Está empezando a tomar forma.
+
+00:02:58.270 --> 00:02:02.200
+Me gusta. Después quiero que el campo de texto ocupe todo el ancho
+
+00:02:02.260 --> 00:02:05.890
+de la pantalla, es decir, el de mi div principal. Ya está mejor alineado.
+
+00:02:05.890 --> 00:02:09.199
+Al final me dedicaré a hacerlo más atractivo porque por ahora
+
+00:02:09.258 --> 00:02:12.940
+no es lo más importante. Ahora pasemos a lo que nos interesa:
+
+00:02:12.980 --> 00:02:16.240
+debemos hacer que aparezca el número del botón presionado en el campo de texto.
+
+00:02:16.300 --> 00:02:19.680
+Y como dije, con una sola línea de JavaScript. Para esto,
+
+00:02:19.720 --> 00:02:24.510
+debemos usar el evento onclick en cada input, y dentro,
+
+00:02:24.580 --> 00:02:27.800
+simplemente obtenemos el elemento del campo de texto
+
+00:02:27.860 --> 00:02:31.360
+usando document, punto, el nombre de nuestro formulario,
+
+00:02:31.480 --> 00:02:36.120
+calculator, luego punto, el nombre de nuestro campo de texto,
+
+00:02:36.140 --> 00:02:39.760
+ans, y punto value. Y a ese elemento le concatenamos el valor del botón
+
+00:02:39.780 --> 00:02:43.960
+clicado, en este caso el siete. Probamos y, como se ve, el siete se añade
+
+00:02:43.970 --> 00:02:47.090
+correctamente en cada clic. Hacemos exactamente lo mismo con los demás botones,
+
+00:02:47.220 --> 00:02:50.810
+cambiando por supuesto el valor concatenado, incluyendo los operadores suma,
+
+00:02:50.820 --> 00:02:54.880
+resta, multiplicación y división. Atención: para la multiplicación el operador
+
+00:02:54.920 --> 00:02:59.400
+es un asterisco, no una X. Y para el botón clear será más bien un botón
+
+00:02:59.660 --> 00:03:03.300
+de tipo reset. Esto reiniciará todo el formulario,
+
+00:03:03.360 --> 00:03:06.489
+es decir, vaciará nuestro campo de texto, que es exactamente lo que queremos,
+
+00:03:06.560 --> 00:03:10.090
+y nos evita usar un onclick en este caso.
+
+00:03:10.100 --> 00:03:12.940
+Para el botón igual lo haré en un momento, porque la instrucción cambia un poco:
+
+00:03:12.980 --> 00:03:16.660
+ahí es donde ocurre toda la magia. Primero, verifico que todos los botones
+
+00:03:16.680 --> 00:03:20.240
+funcionen correctamente. Como se ve, el botón clear también funciona bien.
+
+00:03:20.320 --> 00:03:24.480
+Y ahora, para el botón igual, también usaré onclick,
+
+00:03:24.500 --> 00:03:28.500
+pero en lugar de concatenar un carácter, vamos a usar la función
+
+00:03:28.540 --> 00:03:32.600
+eval de JavaScript y pasarle como parámetro el valor presente en
+
+00:03:32.680 --> 00:03:36.760
+el campo de texto. Así. Aquí ya no concatenamos; asignamos directamente
+
+00:03:36.820 --> 00:03:39.100
+el resultado al campo de texto.
+
+00:03:39.120 --> 00:03:43.080
+Probamos, y como se ve, realiza correctamente las operaciones:
+
+00:03:43.160 --> 00:03:47.100
+suma, resta, multiplicación y división, incluso con decimales.
+
+00:03:47.120 --> 00:03:51.300
+Y listo. Tan simple como eso, ahora tienes una calculadora hecha en
+
+00:03:51.440 --> 00:03:54.069
+HTML, CSS y gracias a una sola instrucción de JavaScript puro.

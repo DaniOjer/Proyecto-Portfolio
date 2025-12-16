@@ -1,0 +1,250 @@
+WEBVTT
+
+00:00:00.510 --> 00:00:02.530
+Visual Studio Code, ein kostenloses und quelloffenes Programm
+
+00:00:02.530 --> 00:00:04.330
+zum Bearbeiten von Code.
+
+00:00:04.410 --> 00:00:06.610
+Software ist einfach eine Sammlung von Textdateien,
+
+00:00:06.610 --> 00:00:07.930
+die auf eine präzise Weise organisiert sind.
+
+00:00:08.370 --> 00:00:10.610
+VS Code bietet eine integrierte Entwicklungsumgebung,
+
+00:00:10.610 --> 00:00:13.390
+um Ihnen beim effektiven Bearbeiten, Analysieren und Verwalten
+
+00:00:13.390 --> 00:00:14.430
+dieser Dateien zu helfen.
+
+00:00:14.510 --> 00:00:16.630
+Es ist ein Microsoft-Projekt, das erstmals
+
+00:00:16.630 --> 00:00:18.810
+2015 als ein leichtgewichtiger, plattformübergreifender
+
+00:00:18.810 --> 00:00:21.290
+Code-Editor erschien, der jeden Monat ein neues Update ausliefert.
+
+00:00:21.930 --> 00:00:22.750
+Heute ist er der weltweit beliebteste
+
+00:00:22.750 --> 00:00:23.750
+Code-Editor.
+
+00:00:24.310 --> 00:00:26.630
+Laden Sie es herunter und verwenden Sie es dann, um einen Ordner
+
+00:00:26.630 --> 00:00:27.890
+zu öffnen, der Ihre Anwendungsdateien enthält.
+
+00:00:28.490 --> 00:00:29.390
+Bevor Sie hochwertigen Code schreiben können,
+
+00:00:29.390 --> 00:00:31.689
+müssen Sie den Editor großartig aussehen lassen,
+
+00:00:31.689 --> 00:00:34.090
+indem Sie auf das Einstellungssymbol klicken, um Ihre
+
+00:00:34.090 --> 00:00:35.950
+Syntax- und Icon-Themes zu aktualisieren.
+
+00:00:35.970 --> 00:00:38.090
+Als Nächstes werden Sie feststellen, dass der Datei-Explorer
+
+00:00:38.090 --> 00:00:39.610
+alle Dateien in diesem Verzeichnis enthält.
+
+00:00:39.850 --> 00:00:41.390
+Öffnen Sie eine Datei, und Sie werden bemerken, wie der Text
+
+00:00:41.390 --> 00:00:42.350
+im Inneren farbig ist.
+
+00:00:42.450 --> 00:00:44.310
+Das liegt daran, dass VS Code die
+
+00:00:44.310 --> 00:00:46.170
+Symbole innerhalb der Datei analysiert, um die Syntaxhervorhebung durchzuführen.
+
+00:00:47.630 --> 00:00:49.550
+Es erkennt automatisch Probleme in Ihrem Code.
+
+00:00:49.690 --> 00:00:51.750
+Wenn eine Variable nicht verwendet wird, wird sie
+
+00:00:51.750 --> 00:00:52.730
+etwas opaker.
+
+00:00:52.850 --> 00:00:55.150
+Eine gelbe Linie erscheint, wenn Ihr Code nicht
+
+00:00:55.150 --> 00:00:55.750
+kompiliert.
+
+00:00:55.750 --> 00:00:57.390
+Öffnen Sie die Datei für weitere Details.
+
+00:00:57.710 --> 00:00:59.850
+Es erstellt auch eine Gliederung der Code-Struktur,
+
+00:00:59.850 --> 00:01:01.590
+um schnell zu der Zeile des Codes zu navigieren,
+
+00:01:01.590 --> 00:01:02.210
+die Sie suchen.
+
+00:01:02.770 --> 00:01:04.030
+Wenn Sie nun anfangen, Code in dieser Datei
+
+00:01:04.030 --> 00:01:05.970
+zu schreiben, werden Sie feststellen, dass ein kleines Feld
+
+00:01:05.970 --> 00:01:07.010
+beim Tippen erscheint.
+
+00:01:07.190 --> 00:01:09.530
+Professionelle Entwickler schreiben selten jedes Zeichen.
+
+00:01:09.870 --> 00:01:11.650
+Stattdessen verwenden sie VS Codes
+
+00:01:11.650 --> 00:01:14.550
+IntelliSense, um den Code, den sie schreiben wollten, automatisch zu vervollständigen.
+
+00:01:14.790 --> 00:01:16.450
+Wenn der richtige Vorschlag erscheint, klicken Sie auf
+
+00:01:16.450 --> 00:01:17.830
+Tab oder Enter, um ihn zu vervollständigen.
+
+00:01:18.030 --> 00:01:19.490
+Sie könnten auch mit der rechten Maustaste auf Ihren Code
+
+00:01:19.490 --> 00:01:21.810
+klicken, um eine Vielzahl von Optionen zur Analyse
+
+00:01:21.810 --> 00:01:22.750
+und Refaktorierung zu finden.
+
+00:01:22.750 --> 00:01:24.230
+Aber fast alles, was Sie von Hand tun
+
+00:01:24.230 --> 00:01:25.790
+können, können Sie mit der Tastatur
+
+00:01:25.790 --> 00:01:26.150
+schneller erledigen.
+
+00:01:26.290 --> 00:01:28.030
+Drücken Sie Strg-Umschalttaste-P, um
+
+00:01:28.030 --> 00:01:28.890
+die Befehlspalette zu öffnen.
+
+00:01:28.970 --> 00:01:30.750
+Von hier aus können Sie schnell auf jeden VS
+
+00:01:30.750 --> 00:01:32.590
+Code-Befehl oder jede Datei in Ihrem
+
+00:01:32.590 --> 00:01:32.930
+Projekt zugreifen.
+
+00:01:33.170 --> 00:01:35.090
+Verwenden wir sie, um eine Terminalsitzung zu öffnen,
+
+00:01:35.330 --> 00:01:36.850
+die die Befehlszeile hier unten herbringt.
+
+00:01:37.490 --> 00:01:39.190
+Wir können sie verwenden, um Befehle in diesem Projekt auszuführen,
+
+00:01:39.510 --> 00:01:41.490
+wie Git init, um die Quellcodeverwaltung einzuschalten.
+
+00:01:41.790 --> 00:01:43.410
+Oder noch besser, wir können auf das Quellcodeverwaltungssymbol
+
+00:01:43.410 --> 00:01:44.830
+klicken, um Git-Befehle mit einer visuellen Oberfläche auszuführen.
+
+00:01:46.610 --> 00:01:49.090
+VS Code ist bewusst minimalistisch, aber als
+
+00:01:49.090 --> 00:01:50.970
+quelloffenes JavaScript-Projekt ist es
+
+00:01:50.970 --> 00:01:51.710
+einfach zu erweitern.
+
+00:01:51.710 --> 00:01:53.910
+Im Erweiterungsfenster finden Sie eine riesige
+
+00:01:53.910 --> 00:01:56.450
+Anzahl von Paketen, die spezialisierte Tools für
+
+00:01:56.450 --> 00:01:58.470
+jedes Framework oder jede Sprache, mit der Sie arbeiten, anbieten.
+
+00:01:58.550 --> 00:01:59.830
+Die meisten Softwareprojekte arbeiten
+
+00:01:59.830 --> 00:02:01.110
+in irgendeiner Weise mit der Cloud.
+
+00:02:01.450 --> 00:02:03.390
+Die Remote-Schaltfläche kann Ihren Editor mit einem
+
+00:02:03.390 --> 00:02:05.830
+entfernten GitHub-Repository, einem Docker-Container
+
+00:02:05.830 --> 00:02:06.430
+oder einem Cloud-Server verbinden.
+
+00:02:07.009 --> 00:02:08.789
+Und Sie können VS Code sogar in der
+
+00:02:08.789 --> 00:02:10.510
+Cloud ausführen, um über den Browser
+
+00:02:10.510 --> 00:02:11.370
+auf jeder Maschine darauf zuzugreifen.
+
+00:02:11.690 --> 00:02:13.690
+Das war VS Code in 100 Sekunden.
+
+00:02:14.010 --> 00:02:14.610
+Klicken Sie auf den Like-Button
+
+00:02:14.610 --> 00:02:16.350
+und abonnieren Sie, wenn Sie mehr kurze Videos
+
+00:02:16.350 --> 00:02:16.770
+wie dieses sehen möchten.
+
+00:02:17.090 --> 00:02:19.390
+Und wenn Sie Ihre Produktivität als Entwickler
+
+00:02:19.390 --> 00:02:21.570
+wirklich maximieren möchten, habe ich einen neuen VS
+
+00:02:21.570 --> 00:02:23.990
+Code Magic Tricks-Kurs gestartet, der eine Menge
+
+00:02:23.990 --> 00:02:26.070
+Produktivitäts-Hacks für Anfänger und fortgeschrittene Entwickler enthält.
+
+00:02:27.050 --> 00:02:28.710
+Die ersten 10 Videos sind kostenlos, also
+
+00:02:28.710 --> 00:02:31.370
+schauen Sie sie sich auf Fireship.io an. Danke fürs Zuschauen und
+
+00:02:31.370 --> 00:02:32.610
+wir sehen uns beim nächsten Mal.

@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:00.290 --> 00:00:01.250
+Hola a todos, bienvenidos a mi canal de
+
+2
+00:00:01.250 --> 00:00:03.870
+SkillsBuildTraining en Youtube, yo soy Silha y este
+
+3
+00:00:03.870 --> 00:00:05.610
+canal se trata de enseñarles cómo convertirse en
+
+4
+00:00:05.610 --> 00:00:06.890
+un IT Pro muy rápido.
+
+5
+00:00:07.050 --> 00:00:08.590
+Hoy vamos a enseñarles cómo configurar el código
+
+6
+00:00:08.590 --> 00:00:09.870
+de Visual Studio para el desarrollo web.
+
+7
+00:00:12.510 --> 00:00:14.310
+Primero de todo, necesitamos descargar el código VS.
+
+8
+00:00:14.730 --> 00:00:17.450
+Podemos descargarlo de la página oficial muy fácilmente.
+
+9
+00:00:17.790 --> 00:00:19.510
+Después de eso, solo necesitamos instalarlo en nuestro
+
+10
+00:00:19.510 --> 00:00:21.890
+sistema siguiendo las instrucciones en la pantalla.
+
+11
+00:00:22.250 --> 00:00:23.830
+Después de que hayamos terminado de instalar el
+
+12
+00:00:23.830 --> 00:00:26.750
+código VS, ahora necesitamos instalar algunas extensiones para
+
+13
+00:00:26.750 --> 00:00:28.170
+prepararlo para el desarrollo web.
+
+14
+00:00:28.600 --> 00:00:29.510
+Así que haz clic en este icono de
+
+15
+00:00:29.510 --> 00:00:32.010
+extensión y desde la tabla de búsqueda, búsqueda
+
+16
+00:00:32.010 --> 00:00:34.570
+Live Server, selecciona uno y lo instala.
+
+17
+00:00:34.850 --> 00:00:37.270
+Esta extensión crea un servidor local y te
+
+18
+00:00:37.270 --> 00:00:39.010
+permite ver los cambios en tiempo real.
+
+19
+00:00:39.570 --> 00:00:41.290
+Y obviamente necesitamos eso para el desarrollo web.
+
+20
+00:00:41.870 --> 00:00:44.530
+La próxima extensión que necesitamos instalar es Javascript
+
+21
+00:00:44.530 --> 00:00:45.010
+Snippet.
+
+22
+00:00:45.490 --> 00:00:47.770
+Así que solo búsquedla en las extensiones y
+
+23
+00:00:47.770 --> 00:00:48.370
+instala esta.
+
+24
+00:00:48.650 --> 00:00:50.470
+Esto te ayudará con tu código de Javascript,
+
+25
+00:00:50.930 --> 00:00:52.910
+ya que Javascript será la parte mayor de
+
+26
+00:00:52.910 --> 00:00:53.390
+tu desarrollo web.
+
+27
+00:00:54.070 --> 00:00:56.770
+La última extensión que necesitamos instalar es Bootstrap.
+
+28
+00:00:56.770 --> 00:00:58.650
+De nuevo, solo búsquedla y la instala.
+
+29
+00:00:59.010 --> 00:01:00.130
+Ya terminamos con la instalación.
+
+30
+00:01:00.370 --> 00:01:02.090
+Ahora, creamos un proyecto y dentro de ese
+
+31
+00:01:02.090 --> 00:01:03.530
+proyecto, creamos un archivo HTML.
+
+32
+00:01:04.090 --> 00:01:05.610
+Primero, creamos un proyecto.
+
+33
+00:01:05.910 --> 00:01:08.110
+Después, creamos un archivo en este proyecto con
+
+34
+00:01:08.110 --> 00:01:10.970
+el nombre index.html. Y ahora, probemos nuestro
+
+35
+00:01:10.970 --> 00:01:11.450
+ambiente de desarrollo web.
+
+36
+00:01:12.230 --> 00:01:14.310
+Hay una cosa en VS Code llamada Emmet.
+
+37
+00:01:14.510 --> 00:01:17.070
+Básicamente, te permite escribir la mayoría del código
+
+38
+00:01:17.070 --> 00:01:18.470
+sin escribirlo.
+
+39
+00:01:18.470 --> 00:01:20.130
+Por ejemplo, si escribo aquí!
+
+40
+00:01:21.030 --> 00:01:25.450
+Puedes ver que Emmet apareció y nos sugiere
+
+41
+00:01:25.450 --> 00:01:26.490
+usar el código.
+
+42
+00:01:26.490 --> 00:01:27.770
+Así que solo lo haré clic en él
+
+43
+00:01:27.770 --> 00:01:29.310
+o también puedes presionar el botón Tab.
+
+44
+00:01:29.810 --> 00:01:31.690
+Y aquí tenemos la estructura básica para la
+
+45
+00:01:31.690 --> 00:01:32.070
+página HTML.
+
+46
+00:01:32.850 --> 00:01:34.270
+Ahora muestra que nuestro ambiente de desarrollo web
+
+47
+00:01:34.270 --> 00:01:37.190
+está listo en VS Code y podemos empezar
+
+48
+00:01:37.190 --> 00:01:39.090
+a desarrollar nuestros sitios web y páginas web.
+
+49
+00:01:39.670 --> 00:01:40.750
+Así que eso es todo en este video.
+
+50
+00:01:40.890 --> 00:01:41.790
+Espero que lo hayas disfrutado.
+
+51
+00:01:42.130 --> 00:01:43.990
+Clica en el botón de suscripción y te
+
+52
+00:01:43.990 --> 00:01:44.830
+veré en otro video.

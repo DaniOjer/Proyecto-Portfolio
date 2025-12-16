@@ -1,0 +1,140 @@
+WEBVTT
+
+00:00:00.510 --> 00:00:02.530
+Visual Studio Code, ein kostenloses und quelloffenes Programm zum Bearbeiten von Code.
+
+00:00:02.530 --> 00:00:04.330
+Software ist einfach eine Sammlung von Textdateien,
+die auf eine präzise Weise organisiert sind.
+
+00:00:04.410 --> 00:00:06.610
+VS Code bietet eine integrierte Entwicklungsumgebung
+(Integrated Development Environment - IDE), um Ihnen beim effektiven
+Bearbeiten, Analysieren und Verwalten dieser Dateien zu helfen.
+
+00:00:14.510 --> 00:00:16.630
+Es ist ein Microsoft-Projekt, das erstmals 2015
+als ein leichtgewichtiger, plattformübergreifender Code-Editor erschien,
+der jeden Monat ein neues Update ausliefert.
+
+00:00:21.930 --> 00:00:22.750
+Heute ist er der weltweit beliebteste Code-Editor.
+
+00:00:24.310 --> 00:00:26.630
+Laden Sie es herunter und verwenden Sie es dann, um einen Ordner zu öffnen,
+der Ihre Anwendungsdateien enthält.
+
+00:00:28.490 --> 00:00:29.390
+Bevor Sie hochwertigen Code schreiben können,
+müssen Sie den Editor großartig aussehen lassen,
+indem Sie auf das Einstellungssymbol klicken, um Ihre
+Syntax- und Icon-Themes zu aktualisieren.
+
+00:00:35.970 --> 00:00:38.090
+Als Nächstes werden Sie feststellen, dass der Datei-Explorer
+alle Dateien in diesem Verzeichnis enthält.
+
+00:00:39.850 --> 00:00:41.390
+Öffnen Sie eine Datei, und Sie werden bemerken,
+wie der Text im Inneren farbig ist.
+
+00:00:42.450 --> 00:00:44.310
+Das liegt daran, dass VS Code die Symbole innerhalb der Datei analysiert,
+um die Syntaxhervorhebung durchzuführen.
+
+00:00:47.630 --> 00:00:49.550
+Es erkennt automatisch Probleme in Ihrem Code.
+
+00:00:49.690 --> 00:00:51.750
+Wenn eine Variable nicht verwendet wird, wird sie etwas opaker.
+
+00:00:52.850 --> 00:00:55.150
+Eine gelbe Linie erscheint, wenn Ihr Code nicht kompiliert.
+
+00:00:55.750 --> 00:00:57.390
+Öffnen Sie die Datei für weitere Details.
+
+00:00:57.710 --> 00:00:59.850
+Es erstellt auch eine Gliederung der Code-Struktur,
+um schnell zu der Zeile des Codes zu navigieren, die Sie suchen.
+
+00:01:02.770 --> 00:01:04.030
+Wenn Sie nun anfangen, Code in dieser Datei zu schreiben,
+werden Sie feststellen, dass ein kleines Feld beim Tippen erscheint.
+
+00:01:07.190 --> 00:01:09.530
+Professionelle Entwickler schreiben selten jedes Zeichen.
+
+00:01:09.870 --> 00:01:11.650
+Stattdessen verwenden sie VS Codes IntelliSense,
+um den Code, den sie schreiben wollten, automatisch zu vervollständigen.
+
+00:01:14.790 --> 00:01:16.450
+Wenn der richtige Vorschlag erscheint,
+klicken Sie auf Tab oder Enter, um ihn zu vervollständigen.
+
+00:01:18.030 --> 00:01:19.490
+Sie könnten auch mit der rechten Maustaste auf Ihren Code klicken,
+um eine Vielzahl von Optionen zur Analyse und Refaktorierung zu finden.
+
+00:01:22.750 --> 00:01:24.230
+Aber fast alles, was Sie von Hand tun können,
+können Sie mit der Tastatur schneller erledigen.
+
+00:01:26.290 --> 00:01:28.030
+Drücken Sie Strg-Umschalt-P (Control-Shift-P),
+um die Befehlspalette zu öffnen.
+
+00:01:28.970 --> 00:01:30.750
+Von hier aus können Sie schnell auf jeden VS-Code-Befehl
+oder jede Datei in Ihrem Projekt zugreifen.
+
+00:01:33.170 --> 00:01:35.090
+Verwenden wir sie, um eine Terminalsitzung zu öffnen,
+die die Befehlszeile hier unten herbringt.
+
+00:01:37.490 --> 00:01:39.190
+Wir können sie verwenden, um Befehle in diesem Projekt auszuführen,
+wie Git init, um die Quellcodeverwaltung einzuschalten.
+
+00:01:41.790 --> 00:01:43.410
+Oder noch besser, wir können auf das Quellcodeverwaltungssymbol klicken,
+um Git-Befehle mit einer visuellen Oberfläche auszuführen.
+
+00:01:46.610 --> 00:01:49.090
+VS Code ist bewusst minimalistisch,
+aber als quelloffenes JavaScript-Projekt ist es einfach zu erweitern.
+
+00:01:51.710 --> 00:01:53.910
+Im Erweiterungsfenster finden Sie eine riesige Anzahl von Paketen,
+die spezialisierte Tools für jedes Framework oder jede Sprache,
+mit der Sie arbeiten, anbieten.
+
+00:01:58.550 --> 00:01:59.830
+Die meisten Softwareprojekte arbeiten in irgendeiner Weise mit der Cloud.
+
+00:02:01.450 --> 00:02:03.390
+Die Remote-Schaltfläche kann Ihren Editor mit einem entfernten
+GitHub-Repository, einem Docker-Container oder einem Cloud-Server verbinden.
+
+00:02:07.009 --> 00:02:08.789
+Und Sie können VS Code sogar in der Cloud ausführen,
+um über den Browser auf jeder Maschine darauf zuzugreifen.
+
+00:02:11.690 --> 00:02:13.690
+Das war VS Code in 100 Sekunden.
+
+00:02:14.010 --> 00:02:14.610
+Klicken Sie auf den Like-Button
+und abonnieren Sie, wenn Sie mehr kurze Videos wie dieses sehen möchten.
+
+00:02:17.090 --> 00:02:19.390
+Und wenn Sie Ihre Produktivität als Entwickler wirklich maximieren möchten,
+habe ich einen neuen VS Code Magic Tricks-Kurs gestartet,
+der eine Menge Produktivitäts-Hacks für Anfänger und
+fortgeschrittene Entwickler enthält.
+
+00:02:27.050 --> 00:02:28.710
+Die ersten 10 Videos sind kostenlos,
+also schauen Sie sie sich auf Fireship.io an.
+Danke fürs Zuschauen und wir sehen uns beim nächsten Mal.

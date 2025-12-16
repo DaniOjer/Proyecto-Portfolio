@@ -1,0 +1,14 @@
+Favicon - SÍ
+Html5 para imagenes(figure) - SÍ
+Imagen según dispositivo (source) - SÍ
+Título imagen - SÍ
+Etiqueta <video>y sus propiedades - SÍ
+Carátula  - SÍ
+Formatos diferentes - SÍ
+Subtítulos - SÍ
+Fondos
+Mapas - SÍ
+Algún descargable de video, audio,subtítulos - Opción de descargar el mapa
+Iconos - SÍ
+.svg cambia de color - SÍ
+Otras opciones multimedia no contempladas
